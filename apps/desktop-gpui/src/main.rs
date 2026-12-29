@@ -13,6 +13,7 @@ mod hud;
 mod hud_capture;
 mod instance;
 mod keep_awake;
+mod live_recorder;
 mod launch;
 mod locale;
 mod locale_format;
